@@ -2,15 +2,15 @@
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНІСТЮ; чужі роботи, upstream, форки, vendor, submodule, залежності, дані, моделі й медіа — під власними ліцензіями та notices. Кореневий LICENSE не переліцензовує автоматично все дерево.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
-Обов'язково читай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Обов'язково читай [єдину політику ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) та [реєстр provenance](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** прямо названі свобода користування, вивчення, зміни й творення нового; взаємність волі; симетрія автора/користувача; недопущення влади над наступником; більше можливостей і менше залежності; коротке людське формулювання. Це цінності, не окремі юридичні гарантії.
 
-**Не домислювати:** не називати ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. `LicenseRef-Volnist` — користувацький LicenseRef, не сертифікація. Не приписувати патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike чи галузеві заборони. Не переносити VEPL/HFL-чернетки в чинні умови.
+**Не домислювати:** не називати ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID. `LicenseRef-Volnist` — локальний SPDX LicenseRef поза SPDX License List, не стандартний SPDX ID і не сертифікація. Не приписувати патентний grant, гарантії, відповідальність, termination, sublicensing, source disclosure, share-alike чи галузеві заборони. Не переносити VEPL/HFL-чернетки в чинні умови.
 
-Не змінюй LICENSE/VOLNOST.md без прямого рішення власника. Зберігай upstream LICENSE, copyright, SPDX, NOTICE і provenance. Перевіряй origin, авторство, commit/версію й scope до копіювання; невідоме = `BLOCKED / ASK-OWNER`.
+Не змінюй LICENSE/VOLNOST.md без прямого рішення власника. Зовнішні контриб'ютори й AI/service-generated матеріали не стають нашими автоматично: перевір ліцензійну заяву, умови сервісу й право на ліцензування. Зберігай upstream LICENSE, copyright, SPDX, NOTICE і provenance. Перевіряй origin, авторство, commit/версію й scope до копіювання; невідоме = `BLOCKED / ASK-OWNER`.
 
 
 
