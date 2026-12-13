@@ -85,7 +85,7 @@ semantic admission. Деталі: [guix/README.uk.md](guix/README.uk.md).
 
 ВОЛЬНІСТЬ — короткий людяний принцип свободи користуватися, вивчати, змінювати й творити нове, поважаючи волю інших та свободу наступників. Переваги — зрозумілість, взаємність, стислість, етичний акцент на більшій кількості можливостей і меншій залежності. Не приписуйте п'яти реченням окремих положень про патенти, комерційне розповсюдження, гарантії, copyleft чи сумісність.
 
-Повні правила: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
+Повні правила: [VOLNOST-POLICY.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
 
 
 ## Ліцензія та походження
