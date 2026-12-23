@@ -31,7 +31,7 @@ Backend отримує вже визначену identity `(domain, exact bits)`
 відновлювати значення з machine width, текстового імені чи legacy
 `Sens8`/`Function8` table.
 
-За Contract 11.6 D1–D7 є current domains; D8 — research і тут fail-closed.
+Це сховище закріплено за [SENS Contract 11.6](release/sens-source.pin): у ньому D1–D7 є чинними доменами, D8 — дослідницький і тут fail-closed. Чинний контракт самої мови — у [SENS](https://github.com/juv4uk/sens/blob/main/CURRENT.md).
 Однаковий payload у різних domains лишається різною identity.
 
 ## Канонічна мова (без GPU)
