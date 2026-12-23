@@ -85,7 +85,7 @@ semantic admission. Деталі: [guix/README.uk.md](guix/README.uk.md).
 
 Текст ВОЛЬНОСТЕЙ — коротке людяне формулювання свободи користуватися, вивчати, змінювати й творити нове, поважаючи волю інших та свободу наступників. Переваги — зрозумілість, взаємність, стислість, етичний акцент на більшій кількості можливостей і меншій залежності. Усе сказано в самому LICENSE; не приписуйте йому положень, яких у ньому немає.
 
-Повні правила: [VOLNOSTI-POLICY.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повні правила: [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
 
 ## Ліцензія та походження
@@ -98,4 +98,4 @@ semantic admission. Деталі: [guix/README.uk.md](guix/README.uk.md).
 
 
 
-Повні правила для агентів, переваг і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+Повні правила для агентів, переваг і provenance: [політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
