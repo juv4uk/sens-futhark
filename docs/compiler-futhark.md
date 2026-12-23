@@ -16,8 +16,11 @@ juv4uk/sens
 `host/sens_compiler_request.py` consumes that SENS-owned request directly. It
 validates the version, exact identity, current-law status, role, source SHA,
 Contract 11.6, and role-authority digest. It does not reconstruct the role from
-the identity bits. `host/compiler_backend_v1.py` then adds only the local
-Futhark target mechanism and chooses a target entrypoint.
+the identity bits. This is the repository's pinned historical integration
+envelope, not the current global SENS authority: upstream Contract 12.0
+preserves D1–D11 resident identities, while this backend has not migrated its
+pin or admission set and must still reject D8. `host/compiler_backend_v1.py`
+then adds only the local Futhark target mechanism and chooses a target entrypoint.
 
 This repository owns only target lowering:
 
