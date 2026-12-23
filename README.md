@@ -19,6 +19,8 @@
 
 # sens-futhark
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 Експериментальний GPU host/backend для SENS через Futhark.
 
 ## Межа влади
@@ -89,6 +91,10 @@ semantic admission. Деталі: [guix/README.uk.md](guix/README.uk.md).
 
 
 ## Ліцензія та походження
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Оригінальні авторські матеріали цього репозиторію, права на які належать автору, — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужі роботи, upstream, форки, vendor, submodule, SDK, залежності, дані, моделі, firmware та медіа зберігають власні ліцензії, права, attribution і NOTICE. Кореневий LICENSE не перелицензовує автоматично все дерево.
 
