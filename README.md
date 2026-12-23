@@ -21,6 +21,8 @@
 
 **Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
 
+**Виправлення атрибуції:** машина й програмний інструмент не є автором чи співавтором. Деталі та аудит історичних підписів: [AUTHORSHIP-CORRECTION.md](AUTHORSHIP-CORRECTION.md).
+
 Експериментальний GPU host/backend для SENS через Futhark.
 
 ## Межа влади
