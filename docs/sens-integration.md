@@ -8,7 +8,7 @@ Status: **backend integration contract**.
 
 ```text
 juv4uk/sens
-  Contract 11.6
+  Contract 11.6 (pinned historical snapshot)
   exact (domain,bits)
   execution-conformance/v1
         |
@@ -20,12 +20,14 @@ sens-futhark
 
 The pinned upstream commit is recorded in `integration/sens-execution-conformance.lock`.
 
-Current upstream cut at this integration point:
+Pinned upstream snapshot at `5964c4dd2378364a5307b143a65438f8609fecd6` (Contract 11.6):
 
 ```text
-D1-D7 = current
-D8   = research / fail-closed
+D1-D7 = current in this snapshot
+D8   = research / fail-closed in this snapshot
 ```
+
+This is not the current global SENS status. The upstream production authority has advanced to Contract 12.0; its `CURRENT.md` preserves ratified D1–D11 resident identities. This downstream repository has **not** completed that migration, so it must continue to reject D8 under the old pin. Do not describe D8 as globally research-only.
 
 ## What is imported
 
@@ -71,7 +73,7 @@ oracle_digest
 downstream observable_digest
 ```
 
-Backend availability is never a semantic decision. A missing mechanism is `BLOCKED-MECHANISM`; D8 remains research-only.
+Backend availability is never a semantic decision. A missing mechanism is `BLOCKED-MECHANISM`; D8 remains fail-closed in this backend under the pinned 11.6 integration envelope. That downstream restriction is not a claim about D8's current upstream ratification.
 
 ## Anti-drift rule
 

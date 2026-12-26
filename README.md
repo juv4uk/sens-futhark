@@ -33,7 +33,7 @@ Backend отримує вже визначену identity `(domain, exact bits)`
 відновлювати значення з machine width, текстового імені чи legacy
 `Sens8`/`Function8` table.
 
-Це сховище закріплено за [SENS Contract 11.6](release/sens-source.pin): у ньому D1–D7 є чинними доменами, D8 — дослідницький і тут fail-closed. Чинний контракт самої мови — у [SENS](https://github.com/juv4uk/sens/blob/main/CURRENT.md).
+Це сховище досі використовує **історичний integration pin SENS Contract 11.6** (точний SHA та відкладене оновлення зафіксовані в [release/sens-source.pin](release/sens-source.pin) і [integration lock](integration/sens-execution-conformance.lock)). Лише в тому pinned-зрізі D1–D7 були current, а D8 — research/fail-closed. Це **не опис поточного стану мови SENS**: чинний upstream Contract 12.0 зберігає ратифіковані resident identities D1–D11 ([CURRENT.md](https://github.com/juv4uk/sens/blob/main/CURRENT.md)). `sens-futhark` ще не мігрував на цей контракт, тому його backend і далі fail-closed для D8; це локальна межа допуску backend, а не твердження, що D8 у поточному SENS залишається дослідницьким.
 Однаковий payload у різних domains лишається різною identity.
 
 ## Канонічна мова (без GPU)
